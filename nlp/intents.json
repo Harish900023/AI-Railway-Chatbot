@@ -1,0 +1,41 @@
+{
+  "intents": [
+    {
+      "tag": "train_schedule",
+      "patterns": [
+        "train schedule",
+        "train timings",
+        "arrival time",
+        "departure time",
+        "when is the train"
+      ]
+    },
+    {
+      "tag": "pnr_status",
+      "patterns": [
+        "pnr status",
+        "check pnr",
+        "booking status",
+        "ticket status"
+      ]
+    },
+    {
+      "tag": "fare_details",
+      "patterns": [
+        "fare details",
+        "ticket price",
+        "how much is the fare",
+        "cost of ticket"
+      ]
+    },
+    {
+      "tag": "greeting",
+      "patterns": [
+        "hi",
+        "hello",
+        "hey",
+        "good morning"
+      ]
+    }
+  ]
+}

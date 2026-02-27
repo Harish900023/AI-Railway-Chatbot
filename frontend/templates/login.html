@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Login | AI Railway Assistant</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+
+<div class="login-container">
+    <h2>🔐 Login</h2>
+
+    <form method="POST">
+        <input type="text" name="username" placeholder="User ID" required>
+        <input type="password" name="password" placeholder="Password" required>
+
+        <button type="submit">Login</button>
+
+        {% if error %}
+        <p class="login-error">{{ error }}</p>
+        {% endif %}
+    </form>
+
+    <p class="switch-auth">
+        New user?
+        <a href="/register">Register here</a>
+    </p>
+
+    <p class="login-note">
+        Final Year Project<br>
+        AI-Based Smart Railway Enquiry System
+    </p>
+</div>
+
+</body>
+</html>

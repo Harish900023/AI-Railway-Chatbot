@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Register | AI Railway Assistant</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+
+<div class="login-container">
+    <h2>📝 Register</h2>
+
+    <form method="POST">
+        <input type="text" name="username" placeholder="Choose User ID" required>
+        <input type="password" name="password" placeholder="Choose Password" required>
+
+        <button type="submit">Register</button>
+
+        {% if error %}
+        <p class="login-error">{{ error }}</p>
+        {% endif %}
+    </form>
+
+    <p class="switch-auth">
+        Already have an account?
+        <a href="/">Login</a>
+    </p>
+</div>
+
+</body>
+</html>

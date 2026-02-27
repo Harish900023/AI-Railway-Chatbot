@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AI Railway Booking Assistant</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="/static/css/style.css">
+
+    <!-- Icons -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<!-- ABOUT US MODAL -->
+<div id="aboutModal" class="about-modal">
+    <div class="about-content">
+        <h2>👥 Project Team</h2>
+
+        <p class="college">
+            Final Year B.Tech Project<br>
+            Department of Computer Science
+        </p>
+
+        <ul class="team-list">
+            <li>👤 <b>CHILLAPALLI HARISH</b></li>
+            <li>👤 <b>LAMBU BHUVANESWARI</b></li>
+            <li>👤 <b>UDDANTI BHANUTEJA</b></li>
+            <li>👤 <b>PADAVALA VENKATA KANAKA SWAPNA</b></li>
+        </ul>
+
+        <button class="close-btn" onclick="closeAbout()">Close</button>
+    </div>
+</div>
+
+<body>
+
+<div class="app-container hidden" id="app">
+
+
+    <!-- HEADER -->
+  <header class="app-header">
+    <div class="header-left">
+        <i class="fas fa-train train-icon"></i>
+        <span>AI Railway Assistant</span>
+    </div>
+
+    <div class="header-actions">
+        <button class="about-btn" onclick="openAbout()">👥</button>
+        <button id="themeToggle" onclick="toggleTheme()">🌙</button>
+    </div>
+    <a href="/logout" class="logout-btn">Logout</a>
+
+</header>
+
+
+
+    <!-- CHAT AREA -->
+    <div id="chatMessages" class="chat-area">
+
+        <!-- Welcome Card -->
+        <div class="bot-card">
+            <h3>👋 Welcome!</h3>
+            <p>I can help you with:</p>
+            <ul>
+                <li>🚆 Train Schedules</li>
+                <li>💺 Seat Availability</li>
+                <li>🎫 Fare Details</li>
+                <li>📋 PNR Status</li>
+            </ul>
+        </div>
+
+    </div>
+
+    <!-- INPUT AREA -->
+    <div class="input-area">
+        <input type="text" id="userInput" placeholder="Ask about trains, seats, fares...">
+        <button onclick="startVoice()" class="mic-btn">
+            <i class="fas fa-microphone"></i>
+        </button>
+        <button onclick="sendMessage()" class="send-btn">
+            <i class="fas fa-paper-plane"></i>
+        </button>
+    </div>
+
+</div>
+
+<!-- JS -->
+<script src="/static/js/chat.js"></script>
+
+</body>
+
+<!-- SPLASH SCREEN -->
+<div id="splash">
+    <img src="/static/images/logo.png" class="splash-logo">
+    <h1>AI Railway Assistant</h1>
+    <p>Smart • Fast • Reliable</p>
+</div>
+
+</html>
